@@ -1,0 +1,7 @@
+import turtle
+v = turtle.Turtle()
+turtle.Screen().bgcolor("cadet blue")
+turtle.Screen().setup(300,400)
+for i in range(4):
+    v.forward(100)
+    v.left(90)
